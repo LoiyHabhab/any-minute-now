@@ -1,0 +1,11 @@
+{
+  "name": "any-minute-now",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes http-server -c-1 .",
+    "test": "node tests/check.js"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}

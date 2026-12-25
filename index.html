@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Any Minute Now</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2b0d24">
+<meta name="description" content="Guess when it happens. Closest wins. Everyone else gets squashed.">
+<link rel="canonical" href="https://loiyhabhab.com/any-minute-now/">
+<meta property="og:title" content="Any Minute Now">
+<meta property="og:description" content="Guess when it happens. Closest wins. Everyone else gets squashed.">
+<meta property="og:url" content="https://loiyhabhab.com/any-minute-now/">
+<meta property="og:image" content="https://loiyhabhab.com/projects/any-minute-now/desktop.webp">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Bowlby+One&family=Chango&family=Figtree:wght@500;700;800&family=Grandstander:wght@800&family=Lilita+One&family=Silkscreen:wght@700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="setup">
+<main id="scene">
+  <canvas id="art" aria-hidden="true"></canvas>
+  <header>
+    <div><h1 id="title">Any Minute Now</h1><span id="clock" role="timer" aria-live="off"></span></div>
+    <nav aria-label="Game menu">
+      <button id="b-look" aria-label="Worlds and chasers"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c2 0 2-1.500 1.300-2.500-.8-1.200 0-2.500 1.400-2.500H17a4 4 0 0 0 4-4c0-5-4-9-9-9Z"/><circle cx="7.500" cy="11" r="1.300"/><circle cx="11" cy="7.300" r="1.300"/><circle cx="15.700" cy="8.300" r="1.300"/></svg></button>
+      <button id="b-sound" aria-label="Sound"><svg viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 19V5L7.500 9.500Z"/><path class="on" d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="off" d="m16 9.500 5 5m0-5-5 5"/></svg></button>
+      <button id="b-cup" aria-label="Trophies"><svg viewBox="0 0 24 24"><path d="M7 4h10v5a5 5 0 0 1-10 0ZM7 6H4c0 3 1 5 3.500 5M17 6h3c0 3-1 5-3.500 5M12 14v4M8 20h8"/></svg></button>
+      <button id="b-set" aria-label="Settings"><svg viewBox="0 0 24 24"><path d="M4 7h9m5 0h2M4 17h2m5 0h9"/><circle cx="15.500" cy="7" r="2.500"/><circle cx="8.500" cy="17" r="2.500"/></svg></button>
+    </nav>
+  </header>
+</main>
+<section id="panel">
+  <div id="body"></div>
+  <div id="foot"></div>
+</section>
+<p id="live" role="status"></p>
+<dialog id="dlg"><div id="dbox"></div></dialog>
+<script src="js/art.js"></script>
+<script src="js/chasers.js"></script>
+<script src="js/props.js"></script>
+<script src="js/worlds.js"></script>
+<script src="js/words.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
